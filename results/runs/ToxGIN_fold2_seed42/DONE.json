@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "ToxGIN_fold2_seed42",
+  "model_id": "ToxGIN",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 42,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.22397843429204672,
+  "val_MCC": 0.8182533391129676,
+  "outer_test_full_MCC": 0.7719327145974866,
+  "outer_test_sensitivity_MCC": 0.7719327145974866,
+  "checkpoint_relpath": "checkpoints/best_ToxGIN_fold2_seed42.pth",
+  "checkpoint_sha256": "5356119a0480164200a4429e05935ad060c62f5e218ef66def42632334b7489e",
+  "val_predictions_sha256": "5babc36055e4cb6964679647a7f0df6c163c549376441304d8a2abacae350bbe",
+  "outer_test_predictions_sha256": "799c9d8566b135843565fd1401ede385a6c7d5d44698f8da8d3f51226b284da1",
+  "hemolysis32_predictions_sha256": "1109596818c91ae4b1d5bb6374626764c6354085984db099c63ef8d04abd80e4",
+  "timestamp": "2026-12-04T17:49:33+08:00"
+}

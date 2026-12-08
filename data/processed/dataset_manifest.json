@@ -1,0 +1,60 @@
+{
+  "mode": "full",
+  "schema_version": "peptiphys3d-v2",
+  "exposure_method": "inter_residue_valid_centroid_density_proxy_v2",
+  "total_peptides": 3850,
+  "toxic_positive": 1925,
+  "nontoxic_negative": 1925,
+  "hemolysis32_peptides": 32,
+  "split_manifest_rows": 19250,
+  "outer_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "max_seq_len": 50,
+  "aaindex_dim": 553,
+  "esm_model": "esm2_t33_650M_UR50D",
+  "esm_dim": 1280,
+  "seq_2d_ready": true,
+  "server_3d_esm_hydrated": false,
+  "server_3slot_hydrated": false,
+  "hemolysis32_3d_esm_hydrated": false,
+  "hemolysis32_3slot_hydrated": false,
+  "files": {
+    "pt_file": "peptitox_3850.pt",
+    "seq_2d_npz": "baselines_seq_2d_3850.npz",
+    "hemolysis32_seq_2d_npz": "hemolysis32_seq_2d.npz",
+    "splits_json": "splits_3850.json",
+    "server_3slot_hydrated_npz": null,
+    "server_3d_hydrated_npz": null,
+    "server_esm_mean_npy": null,
+    "hemolysis32_3slot_hydrated_npz": null,
+    "hemolysis32_3d_hydrated_npz": null,
+    "hemolysis32_esm_mean_npy": null
+  },
+  "artifact_sha256": {
+    "peptitox_3850.pt": "0a43024f27a9d3db7a5e2fd3e89c8f3a990ee2c8eb15402a5b1007c438e1cb5f",
+    "baselines_seq_2d_3850.npz": "9e726df78d4258980cad818c3598b74d767bbaa44929c3e0785b23bb04f4bb02",
+    "hemolysis32_seq_2d.npz": "5fae208d5baef4f790cad2ebb27595da1189f7e50f56838bae0f359645a3b7bf",
+    "splits_3850.json": "01cf425c607156f824636561ab3899ff9c2e266eca25317da5e7e2e19d20a31f"
+  },
+  "datasets": [
+    {
+      "dataset_name": "peptitox_3850",
+      "file": "peptitox_3850.pt",
+      "tensor_compounds": 3850,
+      "tensor_proteins": 3850,
+      "tensor_interactions": 3850,
+      "table1_compounds": 3850,
+      "table1_proteins": 3850,
+      "table1_active": 1925,
+      "table1_inactive": 1925,
+      "folds": 5,
+      "max_length": 50,
+      "hemolysis_diagnostic_peptides": 32
+    }
+  ]
+}

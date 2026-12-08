@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "CAPTP_fold3_seed42",
+  "model_id": "CAPTP",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 42,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.24256542350463162,
+  "val_MCC": 0.8247100998266051,
+  "outer_test_full_MCC": 0.7784879742694871,
+  "outer_test_sensitivity_MCC": 0.7784879742694871,
+  "checkpoint_relpath": "checkpoints/best_CAPTP_fold3_seed42.pth",
+  "checkpoint_sha256": "62b39ade02f74dd0fc42852ef0f634a5605eed73e1684bee8c4aac02b3965591",
+  "val_predictions_sha256": "3a19b72adf4ffc4995da783617b7df03fb2830eee470c66b6bcc58cf5fb2c255",
+  "outer_test_predictions_sha256": "ec5bb559a65b5dfc530c666a18d2b83f8cb03974dc19d4631df5cd4af0b6dfcc",
+  "hemolysis32_predictions_sha256": "36daaa13efe678d762cca0d5d1b097e66a8bfa797e52f7d9e53b26f84ba00bc1",
+  "timestamp": "2026-12-04T16:40:42+08:00"
+}

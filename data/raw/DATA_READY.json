@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "n": 3850,
+  "modalities": {
+    "ESM2": 3850,
+    "PDB": 3850,
+    "three_slot": 3850
+  },
+  "labels": {
+    "0": 1925,
+    "1": 1925
+  },
+  "folds": {
+    "1": {
+      "train": {
+        "n": 2463,
+        "labels": {
+          "1": 1231,
+          "0": 1232
+        }
+      },
+      "val": {
+        "n": 616,
+        "labels": {
+          "1": 308,
+          "0": 308
+        }
+      },
+      "test": {
+        "n": 771,
+        "labels": {
+          "0": 385,
+          "1": 386
+        }
+      }
+    },
+    "2": {
+      "train": {
+        "n": 2466,
+        "labels": {
+          "1": 1235,
+          "0": 1231
+        }
+      },
+      "val": {
+        "n": 615,
+        "labels": {
+          "1": 307,
+          "0": 308
+        }
+      },
+      "test": {
+        "n": 769,
+        "labels": {
+          "0": 386,
+          "1": 383
+        }
+      }
+    },
+    "3": {
+      "train": {
+        "n": 2465,
+        "labels": {
+          "1": 1232,
+          "0": 1233
+        }
+      },
+      "val": {
+        "n": 618,
+        "labels": {
+          "1": 309,
+          "0": 309
+        }
+      },
+      "test": {
+        "n": 767,
+        "labels": {
+          "1": 384,
+          "0": 383
+        }
+      }
+    },
+    "4": {
+      "train": {
+        "n": 2462,
+        "labels": {
+          "1": 1231,
+          "0": 1231
+        }
+      },
+      "val": {
+        "n": 617,
+        "labels": {
+          "0": 309,
+          "1": 308
+        }
+      },
+      "test": {
+        "n": 771,
+        "labels": {
+          "1": 386,
+          "0": 385
+        }
+      }
+    },
+    "5": {
+      "train": {
+        "n": 2462,
+        "labels": {
+          "1": 1230,
+          "0": 1232
+        }
+      },
+      "val": {
+        "n": 616,
+        "labels": {
+          "0": 307,
+          "1": 309
+        }
+      },
+      "test": {
+        "n": 772,
+        "labels": {
+          "1": 386,
+          "0": 386
+        }
+      }
+    }
+  },
+  "excluded": 14,
+  "groups_disjoint": true,
+  "original_split_unchanged": true,
+  "seconds": 12.245782409794629,
+  "new_features_generated": 0,
+  "test_predictions": "NOT_RUN",
+  "manifest_sha256": "2f9db1e9551d027dfd26314a4576e19bcc61c8b6646a1838e3c5794dd45e9699",
+  "parent_hashes": {
+    "/home/zeng/peptiphys3d_lowresource_20261102/stage5_full_20261103/inputs/split_manifest.csv": "3cde970c812c366a52aabb63fe5edc486ecbaf3e6955ac18b7eb40cb0af88e70",
+    "/home/zeng/peptiphys3d_lowresource_20261102/stage5_full_20261103/inputs/development.csv": "6116346db8d7cd1d94a82a02cd3912fa4d9a9c368e9a92689aedd677c6a0c4e9",
+    "/home/zeng/peptiphys3d_lowresource_20261102/stage5_full_20261103/finite_recovery_20261104/summary.json": "a7286ab545c0b601e06e7ff46a8bd1a59b55bf48a79c1b6282c297834461e74d"
+  },
+  "time": "2026-11-04T22:18:11+08:00"
+}

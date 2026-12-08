@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "ToxiPep",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 42,
+  "best_val_loss": 0.29566410823953204,
+  "source_checkpoint": "checkpoints/best_ToxiPep_fold3_seed42.pth",
+  "sha256": "b138aa4af8e049dcf0ba506916d9a0b6f058a4e337bfc88560f203cf97a657a5",
+  "updated_at": "2026-12-04T17:22:29+08:00"
+}

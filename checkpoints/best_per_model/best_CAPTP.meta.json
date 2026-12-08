@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "CAPTP",
+  "is_neural": true,
+  "fold": 1,
+  "seed": 44,
+  "best_val_loss": 0.21957352947719508,
+  "source_checkpoint": "checkpoints/best_CAPTP_fold1_seed44.pth",
+  "sha256": "b064090edd1dbcaba1e3c609c15c845e5cb6b2cfd600247f877711297f2a70c1",
+  "updated_at": "2026-12-04T16:36:35+08:00"
+}

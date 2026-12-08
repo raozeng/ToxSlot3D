@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_Biophys_Potentials",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 42,
+  "best_val_loss": 0.17701584667063722,
+  "source_checkpoint": "checkpoints/best_wo_Biophys_Potentials_fold3_seed42.pth",
+  "sha256": "5eca8af0cda9894dc971aae7e25d1579acaf200af6a1d3cfa1ca812d153d4e50",
+  "updated_at": "2026-12-03T15:19:13+08:00"
+}

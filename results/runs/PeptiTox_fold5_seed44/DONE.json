@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "PeptiTox_fold5_seed44",
+  "model_id": "PeptiTox",
+  "is_neural": true,
+  "fold": 5,
+  "seed": 44,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.31145257988766395,
+  "val_MCC": 0.8021385741710988,
+  "outer_test_full_MCC": 0.8652849740932642,
+  "outer_test_sensitivity_MCC": 0.8652849740932642,
+  "checkpoint_relpath": "checkpoints/best_PeptiTox_fold5_seed44.pth",
+  "checkpoint_sha256": "ced880a42cc10e84a97daa9586b3cc4aaca85b7fc24e3047aefa6b10e6d4f458",
+  "val_predictions_sha256": "10ef9e312cd354bdf72c6193fa74d81c5791a22b3231c8c75febfc3007dd6107",
+  "outer_test_predictions_sha256": "4bde18100acb0ca1385c85267f361b2cf57efb1bd44f444e413055e21eae9800",
+  "hemolysis32_predictions_sha256": "ee525b029ac708dd05bd0e8d9f10dfd3537d0b40ffabd40d01624a4daa2d1ea9",
+  "timestamp": "2026-12-04T18:24:57+08:00"
+}

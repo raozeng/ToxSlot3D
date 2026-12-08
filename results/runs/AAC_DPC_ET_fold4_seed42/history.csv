@@ -1,0 +1,2 @@
+epoch,train_loss,train_bce,train_kl,val_loss,grad_norm_before_clip_max,lr,seconds
+1,0.0,0.0,0.0,0.29151163245895284,0.0,0.0,0.4094

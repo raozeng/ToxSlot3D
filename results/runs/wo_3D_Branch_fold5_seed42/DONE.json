@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "wo_3D_Branch_fold5_seed42",
+  "model_id": "wo_3D_Branch",
+  "is_neural": true,
+  "fold": 5,
+  "seed": 42,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.2551531294209096,
+  "val_MCC": 0.8409135231264717,
+  "outer_test_full_MCC": 0.8808763134560953,
+  "outer_test_sensitivity_MCC": 0.8808763134560953,
+  "checkpoint_relpath": "checkpoints/best_wo_3D_Branch_fold5_seed42.pth",
+  "checkpoint_sha256": "75fb7cb975ed9c5dfb9e2eade874fbf21cb59fe04f5349d6b4ff8e79688cb285",
+  "val_predictions_sha256": "a91e9ee08dad9f601ba967e474d682e3e9274919ad3ffdd04c0019db97f49b0d",
+  "outer_test_predictions_sha256": "23efc84306eda97e6e89506e80267ffb4e5b0d5f06b8f5c3f20969309602dbeb",
+  "hemolysis32_predictions_sha256": "5acc0fea128646d93147bce245131864bc9a11a62f5ba81b38a4314f7cbbb5ce",
+  "timestamp": "2026-12-03T14:29:12+08:00"
+}

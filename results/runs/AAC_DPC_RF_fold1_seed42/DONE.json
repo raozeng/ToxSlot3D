@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "AAC_DPC_RF_fold1_seed42",
+  "model_id": "AAC_DPC_RF",
+  "is_neural": false,
+  "fold": 1,
+  "seed": 42,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.28698199534358154,
+  "val_MCC": 0.7956600627155523,
+  "outer_test_full_MCC": 0.8107733493270329,
+  "outer_test_sensitivity_MCC": 0.8045119570141664,
+  "checkpoint_relpath": "checkpoints/best_AAC_DPC_RF_fold1_seed42.pth",
+  "checkpoint_sha256": "60ad9994c3d5c2252a0b9428db2ac370066471b68ec1cac0f960e3032e689d69",
+  "val_predictions_sha256": "4f3e6839f19715b26ac1e1d60a0f5f78aee1d1715bbbd818a2284cf75be0d7cc",
+  "outer_test_predictions_sha256": "971fb682034b34f2c7a7e70a1bbf813c335fbb2b42d118f55e9ad3b5f7009a49",
+  "hemolysis32_predictions_sha256": "32655c820bf74f01c2e4ce90f80efe6f3dd1035ca97e96e89e206ba0b3dcb847",
+  "timestamp": "2026-12-04T16:06:04+08:00"
+}

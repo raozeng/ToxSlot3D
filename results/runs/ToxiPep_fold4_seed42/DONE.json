@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "ToxiPep_fold4_seed42",
+  "model_id": "ToxiPep",
+  "is_neural": true,
+  "fold": 4,
+  "seed": 42,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.3491819523137252,
+  "val_MCC": 0.7731088908841737,
+  "outer_test_full_MCC": 0.7584847937082848,
+  "outer_test_sensitivity_MCC": 0.7584847937082848,
+  "checkpoint_relpath": "checkpoints/best_ToxiPep_fold4_seed42.pth",
+  "checkpoint_sha256": "ef545148fc5bdffd5be9b7be9662fab8d5792dd53010f2c262f2b455ecb55673",
+  "val_predictions_sha256": "a9949250cb632d75c9b6ab6420d56483082885523c7d8c1d50a2f4ceb9b2efc0",
+  "outer_test_predictions_sha256": "52c88743ffec9f54bab4c01159760773f6dfe174e862889d9e4fbb8b5762479a",
+  "hemolysis32_predictions_sha256": "943f3e8628d574954a0ed357b3f695fc61ea5cf7a1c9608fbba536a066d9c396",
+  "timestamp": "2026-12-04T17:25:30+08:00"
+}

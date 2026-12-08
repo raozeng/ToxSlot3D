@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_3D_Branch",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 43,
+  "best_val_loss": 0.15986113837864033,
+  "source_checkpoint": "checkpoints/best_wo_3D_Branch_fold3_seed43.pth",
+  "sha256": "da84f150cc700bfb47df3d1b03237f7e4f247a95d7a63526d56e0d56193e1a41",
+  "updated_at": "2026-12-03T14:23:10+08:00"
+}

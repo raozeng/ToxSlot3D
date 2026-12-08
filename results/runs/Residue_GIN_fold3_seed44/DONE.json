@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "Residue_GIN_fold3_seed44",
+  "model_id": "Residue_GIN",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 44,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.2109762521095029,
+  "val_MCC": 0.8221525550047608,
+  "outer_test_full_MCC": 0.8052575665468796,
+  "outer_test_sensitivity_MCC": 0.8052575665468796,
+  "checkpoint_relpath": "checkpoints/best_Residue_GIN_fold3_seed44.pth",
+  "checkpoint_sha256": "6fe0854ef0788d18b79b7a03c77d21306b14607c8c31f11c7e826c9b002ac2ec",
+  "val_predictions_sha256": "1fbb894f4956e80b0ed715e90b036b4322509ece9945a7f63210d6cfe4ebf1b5",
+  "outer_test_predictions_sha256": "efa9df46c75ba5d3e47943d6bd731bd99c53df9f00151d6c4ad3e0360c91b5d7",
+  "hemolysis32_predictions_sha256": "45b96378b720e6eff8fceccaf7e6476a0046a4176346c6d17fc04d0709e8fc80",
+  "timestamp": "2026-12-04T17:38:19+08:00"
+}

@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-26T14:52:25.189861+08:00",
+  "n": 3864,
+  "source_files": [
+    {
+      "path": "sources/development_3864_candidate.csv",
+      "sha256": "072ecf996194006a9f6c4cdbd8b268c81a3c93898fa78e0420acb62bb4c0dce0"
+    },
+    {
+      "path": "sources/PeptiTox/Data/merged_data.csv",
+      "sha256": "aa4c4eefb685f7eda773417aae8beae87f31988bfcfb7c21ea9fea8f608ecd17"
+    },
+    {
+      "path": "sources/ToxGIN/train_sequence.csv",
+      "sha256": "1f11b241e62d0a512933a1eba69339aae622481e4bf93e97b27200fafc31c1a3"
+    },
+    {
+      "path": "sources/toxinpred3/toxinpred3.py",
+      "sha256": "ddccdff12046aaf9bb8fcd3ad369017cd112e07538766b282634c053a69ca86f"
+    }
+  ],
+  "public_sources": {
+    "PeptiTox": "https://github.com/WYLqlit/PeptiTox/tree/96b4730a358633d4f6053584c12c7b53659ba5b8",
+    "ToxGIN": "https://github.com/cihebiyql/ToxGIN/tree/f2b7e958e1e9ec183ed18b02816bef4e643bd00f",
+    "feature_definition": "https://github.com/raghavagps/toxinpred3/blob/dcdba833cd48cc8a2090ac90f3319fd9bcb87a1c/toxinpred3.py"
+  },
+  "label_definition": {
+    "0": "original numeric class 0",
+    "1": "original numeric class 1",
+    "mapping_to_biological_toxicity": "NOT_EXPLICITLY_CONFIRMED; paper describes toxic/non-toxic cohorts but CSV/code do not state numeric-to-biological mapping",
+    "flipped": false,
+    "metric_positive_label": 1
+  },
+  "selection": "entire verified shared development set; no external records used",
+  "excluded_sources": [
+    "PepBench",
+    "ToxGIN test 564",
+    "ToxinPred3 pretrained weights"
+  ],
+  "row_order": "stable peptide_id lexicographic"
+}

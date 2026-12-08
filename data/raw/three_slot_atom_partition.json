@@ -1,0 +1,488 @@
+{
+  "description": "Deterministic K=3 sub-residue heavy-atom slot partition (BB=backbone, Lnk=proximal aliphatic linker, Dist=distal pharmacophore) and monomeric aqueous pH 7.4 distal physicochemical reference properties used by ToxSlot3D.",
+  "residues": {
+    "A": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [],
+      "distal_pharmacophore_slot_k2": [
+        "CB"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.62,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "C": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "SG"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.29,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 0.0,
+        "thiol": 1.0
+      }
+    },
+    "D": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": -1.0,
+        "eisenberg_hydrophobicity_h": -0.9,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 2.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "E": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CD",
+        "OE1",
+        "OE2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": -1.0,
+        "eisenberg_hydrophobicity_h": -0.74,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 2.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "F": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CZ"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 1.19,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 1.0,
+        "thiol": 0.0
+      }
+    },
+    "G": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [],
+      "distal_pharmacophore_slot_k2": [],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.48,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "H": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "ND1",
+        "CD2",
+        "CE1",
+        "NE2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.1,
+        "eisenberg_hydrophobicity_h": -0.4,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 1.0,
+        "thiol": 0.0
+      }
+    },
+    "I": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG2"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG1",
+        "CD1"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 1.38,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "K": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG",
+        "CD"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CE",
+        "NZ"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 1.0,
+        "eisenberg_hydrophobicity_h": -1.5,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "L": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "CD1",
+        "CD2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 1.06,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "M": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "SD",
+        "CE"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.64,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "N": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "OD1",
+        "ND2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": -0.78,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "P": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [],
+      "distal_pharmacophore_slot_k2": [
+        "CB",
+        "CG",
+        "CD"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.12,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "Q": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CD",
+        "OE1",
+        "NE2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": -0.85,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "R": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG",
+        "CD"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "NE",
+        "CZ",
+        "NH1",
+        "NH2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 1.0,
+        "eisenberg_hydrophobicity_h": -2.53,
+        "hbond_donors": 3.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "S": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "OG"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": -0.18,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "T": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB",
+        "CG2"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "OG1"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": -0.05,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "V": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG1",
+        "CG2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 1.08,
+        "hbond_donors": 0.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 0.0,
+        "thiol": 0.0
+      }
+    },
+    "W": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "CD1",
+        "CD2",
+        "NE1",
+        "CE2",
+        "CE3",
+        "CZ2",
+        "CZ3",
+        "CH2"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.81,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 0.0,
+        "aromatic": 1.0,
+        "thiol": 0.0
+      }
+    },
+    "Y": {
+      "backbone_slot_k0": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "proximal_linker_slot_k1": [
+        "CB"
+      ],
+      "distal_pharmacophore_slot_k2": [
+        "CG",
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CZ",
+        "OH"
+      ],
+      "distal_pH74_properties": {
+        "formal_charge_q": 0.0,
+        "eisenberg_hydrophobicity_h": 0.26,
+        "hbond_donors": 1.0,
+        "hbond_acceptors": 1.0,
+        "aromatic": 1.0,
+        "thiol": 0.0
+      }
+    }
+  }
+}

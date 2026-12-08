@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "ATSE_fold5_seed43",
+  "model_id": "ATSE",
+  "is_neural": true,
+  "fold": 5,
+  "seed": 43,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.3392533949464091,
+  "val_MCC": 0.772085131887329,
+  "outer_test_full_MCC": 0.8102833295168611,
+  "outer_test_sensitivity_MCC": 0.8102833295168611,
+  "checkpoint_relpath": "checkpoints/best_ATSE_fold5_seed43.pth",
+  "checkpoint_sha256": "e3df9644bae1d3c6371158d842fbe1779e63369f26bb6634e6252baf88c9b367",
+  "val_predictions_sha256": "5c7557b8b888c6386c84cb6f47dc81c51916ce54e29e78a0f56109390d9ce24a",
+  "outer_test_predictions_sha256": "2bde11b9ea3b237811605e15e9d7f084b843aa883d47d14f260fb8a7955d0877",
+  "hemolysis32_predictions_sha256": "358fc725276cdc5bf97da0cbf469f44cc10545780be56d49c8a3efa857e6dd9f",
+  "timestamp": "2026-12-04T17:10:26+08:00"
+}

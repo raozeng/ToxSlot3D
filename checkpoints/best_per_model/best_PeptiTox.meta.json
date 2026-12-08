@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "PeptiTox",
+  "is_neural": true,
+  "fold": 4,
+  "seed": 44,
+  "best_val_loss": 0.19486230075094113,
+  "source_checkpoint": "checkpoints/best_PeptiTox_fold4_seed44.pth",
+  "sha256": "d2c817aa46d72a813c07fdc6d336ff67ba2ffcd85f0a085b2bd23f67e8c7df81",
+  "updated_at": "2026-12-04T18:19:39+08:00"
+}

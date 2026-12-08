@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "wo_Debiased_Loss_fold3_seed43",
+  "model_id": "wo_Debiased_Loss",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 43,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.1776425747560315,
+  "val_MCC": 0.889986279900738,
+  "outer_test_full_MCC": 0.8696326216035256,
+  "outer_test_sensitivity_MCC": 0.8696326216035256,
+  "checkpoint_relpath": "checkpoints/best_wo_Debiased_Loss_fold3_seed43.pth",
+  "checkpoint_sha256": "05cb8f0b39daa80f22c3f9592ad6fab3b0f16ca19b79f1a40b0084e821757d74",
+  "val_predictions_sha256": "a539382b14f85849dcee5ace1a7f1a10cc41177398fad313457d302b23f03daf",
+  "outer_test_predictions_sha256": "1cd09a8199899feba76ef0448707bcad692d444b9538f83add6448ff32ed7ffc",
+  "hemolysis32_predictions_sha256": "786f558ecdac10f99c7a4e81cf557d0b7ae3a737f6893ed022995dd145196dd0",
+  "timestamp": "2026-12-04T15:37:18+08:00"
+}

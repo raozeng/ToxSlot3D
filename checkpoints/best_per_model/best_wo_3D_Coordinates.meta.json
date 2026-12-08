@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_3D_Coordinates",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 42,
+  "best_val_loss": 0.17680049713709126,
+  "source_checkpoint": "checkpoints/best_wo_3D_Coordinates_fold2_seed42.pth",
+  "sha256": "daa505186c666f43b423c4f6c2805d5b9060eea4b6773f5675db5a66f54e82fa",
+  "updated_at": "2026-12-03T17:11:53+08:00"
+}

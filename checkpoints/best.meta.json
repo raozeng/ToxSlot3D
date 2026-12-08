@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "PeptiPhys3D",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 43,
+  "best_val_loss": 0.17715929443497996,
+  "source_checkpoint": "checkpoints/best_PeptiPhys3D_fold2_seed43.pth",
+  "sha256": "c8995ced5ecc3e66d928b0505beb33aca0e9fb6cbff3f8a6807eba547f620b10",
+  "updated_at": "2026-12-03T12:37:32+08:00"
+}

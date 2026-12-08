@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "AAC_DPC_ET",
+  "is_neural": false,
+  "fold": 3,
+  "seed": 42,
+  "best_val_loss": 0.28028413691271087,
+  "source_checkpoint": "checkpoints/best_AAC_DPC_ET_fold3_seed42.pth",
+  "sha256": "75ced440076e41e81e52a4a623854105c12e9c16b5a487139ddca2accf44ed5b",
+  "updated_at": "2026-12-04T16:06:01+08:00"
+}

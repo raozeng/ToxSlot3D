@@ -1,0 +1,489 @@
+[
+  {
+    "peptide_id": "PEPTITOX_04197e73269d99bbc1d90b1bc731e0b312b138a5dcba38d2b076a4f7372bcd3b",
+    "sequence": "KKLFKKILKYLAGPALYKLIKKFLKKKDEL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 30,
+    "name": "BP213",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 90.0,
+      "150": 92.0,
+      "250": 98.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_0c8729a8e115e97830f3898123e1e8dbb523ccbe20f7c5dbed8084743fdb1311",
+    "sequence": "KKLFKKILKYLAGPAKKLFKKILKYLAGPAKKLFKKILKYL",
+    "component": "LEV08_c4783895aa1e15893fe83b07dfcc962225450f4ef5a16e1afa4928f4f1368b4b",
+    "length": 41,
+    "name": "BP201",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 74.0,
+      "150": 81.0,
+      "250": 83.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_0cebd311233665dbe1ea658eeec01478c323253eb1149479819a360a81d31b03",
+    "sequence": "GKKLFKKILKYLAGPAKKLFKKILKYLKDEL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 31,
+    "name": "BP194",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 71.0,
+      "150": 87.0,
+      "250": 92.0
+    },
+    "issues": [
+      {
+        "record_id": "4690",
+        "raw_database_activity": "932 % Hemolysis at 250 µM",
+        "primary_percent": 92.0,
+        "dose_uM": 250
+      }
+    ]
+  },
+  {
+    "peptide_id": "PEPTITOX_0ef7f4642740f15c94c83232a0d57aa6399de0d6f27d97e8d427cfa0e4c73b69",
+    "sequence": "KKLFKKILKYLAVAVVGQATQIAKKDEL",
+    "component": "LEV08_8f2a2b607aa49294794632efd3de1ae1d68eaa11aa264a377c3c4f6d195eb210",
+    "length": 28,
+    "name": "BP188",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 10.0,
+      "150": 24.0,
+      "250": 42.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_129d51e3921947b9636024676a63b4a309c4b93461e5d32a1dfdcc791aa78608",
+    "sequence": "KDWEHLKDWEHLKDWEHLKDEL",
+    "component": "LEV08_71fb9eb2da6f4467251eea443b54895bd74f8512b5a5e4e0a7888a9252baca69",
+    "length": 22,
+    "name": "tag54-2",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 0.0,
+      "150": 0.0,
+      "250": 0.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_138421fc2620c34c33b064f806890894d68df595743062e34b6a153829d0bea1",
+    "sequence": "KKLFKKILKYLAGPAKKLFKKILKYLAGPA",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 30,
+    "name": "BP200",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 79.0,
+      "150": 80.0,
+      "250": 81.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_13f89be71413b0b02489e878b617a3f6c95202c3cb83e99dfa0fefa5502dff95",
+    "sequence": "KKLFKKILKYLKFLHSAK",
+    "component": "LEV08_d69ffb91e04e20a25b37ef5a1f0e1ac79f652c28f7ef3382cc02596ba69976dc",
+    "length": 18,
+    "name": "BP180",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 12.0,
+      "150": 54.0,
+      "250": 58.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_2baf906441e80c9f8829e67670d47b54f7c11e7e914c831297eb94b2d5fa59f4",
+    "sequence": "KKLFKKILKYLKDEL",
+    "component": "LEV08_ae610ccae0002be5f581865a7ed10a6ecaae4ed439754ea6cc99788e5dec078c",
+    "length": 15,
+    "name": "BP214",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 2.0,
+      "150": 6.0,
+      "250": 9.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_2ef9a47b723fa92c747fdefb05e98ffe3e25c786304c5e1ebef700aa7caa9487",
+    "sequence": "SKKLFKKILKYLAGPATTGLPALISW",
+    "component": "LEV08_d788a508d032f2114fbc8c37cb7f32bba31c4b44ca4060843f76e4fc2a2746ea",
+    "length": 26,
+    "name": "BP208",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 15.0,
+      "150": 47.0,
+      "250": 68.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_31d8a49c846126a39de429066704565861947625b96145d9cf849b20b1605343",
+    "sequence": "KKLFKKILKYLAGPATTGLPALISW",
+    "component": "LEV08_d788a508d032f2114fbc8c37cb7f32bba31c4b44ca4060843f76e4fc2a2746ea",
+    "length": 25,
+    "name": "BP171",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 5.0,
+      "150": 16.0,
+      "250": 34.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_36c634b67716ea1417c92f41652c704b64af516b92be151c5b4c9d61b7384fb5",
+    "sequence": "KKLFKKILKYLAGPAKKLFKKILKYLAGPAKKLFKKILKYLKDEL",
+    "component": "LEV08_c4783895aa1e15893fe83b07dfcc962225450f4ef5a16e1afa4928f4f1368b4b",
+    "length": 45,
+    "name": "BP216",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 89.0,
+      "150": 98.0,
+      "250": 100.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_720c79a9ea6625446af31a7e5f5746523b53a8fec1eb41f076a0b17b083eb2f1",
+    "sequence": "KKLFKKILKYLKKLFKKILKYLKDEL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 26,
+    "name": "BP198",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 59.0,
+      "150": 72.0,
+      "250": 72.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_7b639093739c8fc4df232ae20b1c1af2237339ac39c2e171383462e55ab574ad",
+    "sequence": "KKLFKKILKYLTTGLPALISAGPASILAPLGTTLYKLIKKFLKKKDEL",
+    "component": "LEV08_7b639093739c8fc4df232ae20b1c1af2237339ac39c2e171383462e55ab574ad",
+    "length": 48,
+    "name": "BP217",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 91.0,
+      "150": 100.0,
+      "250": 100.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_82535ad87707e76f6afce811b85b739a2ba93a881076aa072fb88a3500a336e9",
+    "sequence": "KKLFKKILKYLAGPAGIGKFLHSAK",
+    "component": "LEV08_d69ffb91e04e20a25b37ef5a1f0e1ac79f652c28f7ef3382cc02596ba69976dc",
+    "length": 25,
+    "name": "BP175",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 6.0,
+      "150": 14.0,
+      "250": 32.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_85c6d433d77d487e042713f7fdfad6005c3b696411dc8e9c2c7d2c8d006b0593",
+    "sequence": "KKLFKKILKYLKKLFKKILKYLKKLFKKILKYL",
+    "component": "LEV08_c4783895aa1e15893fe83b07dfcc962225450f4ef5a16e1afa4928f4f1368b4b",
+    "length": 33,
+    "name": "BP204",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 97.0,
+      "150": 100.0,
+      "250": 100.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_98f8942e2b4a754c589c13acce553a0a602811cea6c57367f5e090ddd1fa9b9f",
+    "sequence": "KKLFKKILKYLAGPAKKLFKKILKYLKDEL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 30,
+    "name": "BP192",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 51.0,
+      "150": 69.0,
+      "250": 69.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_a2ae189ec80ee73de21289f64bed30556ee48e64d773dfbd32e025198f8de5fa",
+    "sequence": "KKLFKKILKYLTTGLPALISW",
+    "component": "LEV08_d788a508d032f2114fbc8c37cb7f32bba31c4b44ca4060843f76e4fc2a2746ea",
+    "length": 21,
+    "name": "BP170",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 82.0,
+      "150": 93.0,
+      "250": 98.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_a5105a538d72b949f8a8e2ac9d3ebc22c22b70bedb279550a67703ee2b79b3b5",
+    "sequence": "KKLFKKILKYLKFLHSAKKDEL",
+    "component": "LEV08_d69ffb91e04e20a25b37ef5a1f0e1ac79f652c28f7ef3382cc02596ba69976dc",
+    "length": 22,
+    "name": "BP182",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 1.0,
+      "150": 38.0,
+      "250": 59.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_b18b53718b26647b1520c2176b6b8820770be870f2e4287608572b68081d9fbc",
+    "sequence": "GKKLFKKILKYLAGPAKKLFKKILKYL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 27,
+    "name": "BP193",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 62.0,
+      "150": 63.0,
+      "250": 74.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_b8191bbff0bd4e87ac2a87b93b3228bc8ccb9c0fe2df4c1fc1f0f9210cc5fa0f",
+    "sequence": "GKKLFKKILKYLAGPAGIGKFLHSAK",
+    "component": "LEV08_d69ffb91e04e20a25b37ef5a1f0e1ac79f652c28f7ef3382cc02596ba69976dc",
+    "length": 26,
+    "name": "BP209",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 1.0,
+      "150": 13.0,
+      "250": 24.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_bdb955407a5b0d84c40a23d5bac0de225382305df091b26e7e7e17a300792ba8",
+    "sequence": "KKLFKKILKYLGIGAVLKVLTTGLKDEL",
+    "component": "LEV08_bdb955407a5b0d84c40a23d5bac0de225382305df091b26e7e7e17a300792ba8",
+    "length": 28,
+    "name": "BP189",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 41.0,
+      "150": 60.0,
+      "250": 86.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_bfbb90267b057d7d73f1e7f0a8eafd57c5d9e359615322d4cfde3b9b6bd7c01f",
+    "sequence": "KKLFKKILKYLAGPAKFLHSAKAGPAKDWEHLKDWEHLKDWEHLKDEL",
+    "component": "LEV08_95a90b7b55ed1f3445ee3985661c8b88e818720ea3cf77d5e167ee086b7ce1bc",
+    "length": 48,
+    "name": "BP235",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 0.0,
+      "150": 0.0,
+      "250": 0.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_c1617f372e14a2c69b0cb6b1d2d4dc3634b3a51b3ff0c9d780c82267c48c8c4d",
+    "sequence": "AVAVVGQATQIAKKKLFKKILKYLKDEL",
+    "component": "LEV08_c1617f372e14a2c69b0cb6b1d2d4dc3634b3a51b3ff0c9d780c82267c48c8c4d",
+    "length": 28,
+    "name": "BP190",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 11.0,
+      "150": 17.0,
+      "250": 32.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_c3d7356e442c53c3306a4e397b36e6b2a54e3141d3227fb5734e891b7f1ab843",
+    "sequence": "KKLFKKILKYLGIGKFLHSAK",
+    "component": "LEV08_d69ffb91e04e20a25b37ef5a1f0e1ac79f652c28f7ef3382cc02596ba69976dc",
+    "length": 21,
+    "name": "BP176",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 3.0,
+      "150": 44.0,
+      "250": 59.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_d5f77d9b5b9197309aac886c0d404dd7dbb688ef1cefc2cd3ac5bdd988e73c81",
+    "sequence": "KKLFKKILKYLAGPAKKLFKKILKYL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 26,
+    "name": "BP202",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 83.0,
+      "150": 93.0,
+      "250": 98.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_de06540f08c2b177919da9a021dcbe97d46714ab97b326d46694d7ea15908675",
+    "sequence": "KKLFKKILKYLTTGLPALISWKDEL",
+    "component": "LEV08_d788a508d032f2114fbc8c37cb7f32bba31c4b44ca4060843f76e4fc2a2746ea",
+    "length": 25,
+    "name": "BP172",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 14.0,
+      "150": 49.0,
+      "250": 63.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_e30695f12554ff68c1eb9a3b26d59020ee8560859997d2585069222f40cfc32d",
+    "sequence": "KKLFKKILKYLKKLFKKILKYL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 22,
+    "name": "BP203",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 91.0,
+      "150": 93.0,
+      "250": 95.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_f18bceaa47f4faaa17157b288d9c8109346221a1d89d58da76f1a8f87fec4e97",
+    "sequence": "GKKLFKKILKYLAGPATTGLPALISW",
+    "component": "LEV08_d788a508d032f2114fbc8c37cb7f32bba31c4b44ca4060843f76e4fc2a2746ea",
+    "length": 26,
+    "name": "BP207",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 5.0,
+      "150": 36.0,
+      "250": 58.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_f2a40eb1ddd06750af6a1268150fa6d4ab8692231a9807ba6d759c6f42e4a57d",
+    "sequence": "SKKLFKKILKYLAGPAKKLFKKILKYL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 27,
+    "name": "BP195",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 71.0,
+      "150": 73.0,
+      "250": 71.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_f45a07f2fe82ddb141cd0aa5caa1de7ec878118281b1546014a67c1388eb06d7",
+    "sequence": "KKLFKKILKYLAGPAKFLHSAK",
+    "component": "LEV08_d69ffb91e04e20a25b37ef5a1f0e1ac79f652c28f7ef3382cc02596ba69976dc",
+    "length": 22,
+    "name": "BP181",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 0.0,
+      "150": 0.0,
+      "250": 0.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_f5e3825ee0d143ad808a1e4262b42bc8777a21880910fb3f1624ccc378f56e62",
+    "sequence": "SKKLFKKILKYLAGPAKKLFKKILKYLKDEL",
+    "component": "LEV08_61e32b5f506a619a3fead7e170baedefc788c5ab972d0bf3184cda9e1f9a5288",
+    "length": 31,
+    "name": "BP196",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 61.0,
+      "150": 66.0,
+      "250": 74.0
+    },
+    "issues": []
+  },
+  {
+    "peptide_id": "PEPTITOX_ffc3d8b8061f5cef9f1a1e71a5e5d5c94d958360453e31d97f3e24f87b699a15",
+    "sequence": "KKLFKKILKYLAGPA",
+    "component": "LEV08_ae610ccae0002be5f581865a7ed10a6ecaae4ed439754ea6cc99788e5dec078c",
+    "length": 15,
+    "name": "BP199",
+    "pmid": "24376887",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871672/",
+    "measurements": {
+      "50": 0.0,
+      "150": 0.0,
+      "250": 0.0
+    },
+    "issues": []
+  }
+]

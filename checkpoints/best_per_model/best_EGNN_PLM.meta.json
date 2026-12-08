@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "EGNN_PLM",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 42,
+  "best_val_loss": 0.1964221679906676,
+  "source_checkpoint": "checkpoints/best_EGNN_PLM_fold2_seed42.pth",
+  "sha256": "5af79610e68ebec6013f40f083a9d932aa910f1b484c24fc9eaeef7a936e256c",
+  "updated_at": "2026-12-04T18:52:12+08:00"
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_MultiScale_Readout",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 43,
+  "best_val_loss": 0.19462451713703247,
+  "source_checkpoint": "checkpoints/best_wo_MultiScale_Readout_fold3_seed43.pth",
+  "sha256": "067c5009783b6809d6880bac3ca761cfeb6760db6877059e5d4a0897ffb1d383",
+  "updated_at": "2026-12-04T14:27:04+08:00"
+}

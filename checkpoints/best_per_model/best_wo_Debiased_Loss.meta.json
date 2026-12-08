@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_Debiased_Loss",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 42,
+  "best_val_loss": 0.17550002259294248,
+  "source_checkpoint": "checkpoints/best_wo_Debiased_Loss_fold2_seed42.pth",
+  "sha256": "a2d5a5217fd4e9a9772aae4f2ba20305fd8b1a423ced226e6128fe3281bcb236",
+  "updated_at": "2026-12-04T15:18:38+08:00"
+}

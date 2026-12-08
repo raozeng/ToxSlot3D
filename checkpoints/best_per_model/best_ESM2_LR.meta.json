@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "ESM2_LR",
+  "is_neural": false,
+  "fold": 3,
+  "seed": 42,
+  "best_val_loss": 0.2684050574291025,
+  "source_checkpoint": "checkpoints/best_ESM2_LR_fold3_seed42.pth",
+  "sha256": "bcfad83530e2ed42c93a40cfc20e24855c31d6222eef267f7c216e661a67dca6",
+  "updated_at": "2026-12-04T16:06:09+08:00"
+}

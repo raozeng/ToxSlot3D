@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "wo_3D_Coordinates_fold5_seed43",
+  "model_id": "wo_3D_Coordinates",
+  "is_neural": true,
+  "fold": 5,
+  "seed": 43,
+  "debiased_loss_gamma": 0.35,
+  "debiased_stratum_weights": {
+    "gamma": 0.35,
+    "mean_raw_weight": 1.0515868446150045,
+    "p_train_cys0": 0.12380952380952381,
+    "p_train_cys1": 0.1683673469387755,
+    "p_train_cys2p": 0.7664796633941094,
+    "w_pos_cys0": 1.8862550774820894,
+    "w_neg_cys0": 0.9509438094636008,
+    "w_pos_cys1": 1.6631853011815492,
+    "w_neg_cys1": 0.9509438094636008,
+    "w_pos_cys2p": 0.9509438094636008,
+    "w_neg_cys2p": 0.9509438094636008
+  },
+  "best_val_loss": 0.25336872172855157,
+  "val_MCC": 0.81182849318635,
+  "outer_test_full_MCC": 0.8938573766136997,
+  "outer_test_sensitivity_MCC": 0.8938573766136997,
+  "checkpoint_relpath": "checkpoints/best_wo_3D_Coordinates_fold5_seed43.pth",
+  "checkpoint_sha256": "b54c827562f225fa255208cf12acb73ffa72827efbdbfbde6a72936559c061e3",
+  "val_predictions_sha256": "676f441cf77298d73ca1d2a2f1600d835b3e3c156c02553f467b6623a0f19262",
+  "outer_test_predictions_sha256": "ae0b6d4ed693c31537e8f1f471ac67f87e7ca909920823a84b359aa36559707d",
+  "hemolysis32_predictions_sha256": "ca636a7b33690a54a0bfe7bccb71c9ac60ff829effea8215bc606ce760112094",
+  "timestamp": "2026-12-04T13:36:48+08:00"
+}

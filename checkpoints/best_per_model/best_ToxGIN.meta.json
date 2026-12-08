@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "ToxGIN",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 44,
+  "best_val_loss": 0.19603444342798343,
+  "source_checkpoint": "checkpoints/best_ToxGIN_fold3_seed44.pth",
+  "sha256": "a3dad8e02564d16090ba7c3ad899cd51e9279d0c40b1e719a3c98c65c348d586",
+  "updated_at": "2026-12-04T17:55:07+08:00"
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "GVP_PLM",
+  "is_neural": true,
+  "fold": 3,
+  "seed": 44,
+  "best_val_loss": 0.19038752049191363,
+  "source_checkpoint": "checkpoints/best_GVP_PLM_fold3_seed44.pth",
+  "sha256": "5f7888468345dae7e08b49726ebc011e7eea915ac02d3b6fbb92f665e6cbb2b0",
+  "updated_at": "2026-12-04T18:39:24+08:00"
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "peptiphys3d-1.0",
+  "mode": "full",
+  "status": "COMPLETE",
+  "expected_runs": 270,
+  "completed_runs": 270,
+  "pending_runs_count": 0,
+  "pending_runs": [],
+  "per_model_status": {
+    "PeptiPhys3D": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_3D_Branch": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_SubResidue_Slots": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_Biophys_Potentials": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_PhysChem_Priors": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_3D_Coordinates": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_MultiScale_Readout": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "wo_Debiased_Loss": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "AAC_DPC_ET": {
+      "expected_runs": 5,
+      "completed_runs": 5,
+      "status": "COMPLETE"
+    },
+    "AAC_DPC_RF": {
+      "expected_runs": 5,
+      "completed_runs": 5,
+      "status": "COMPLETE"
+    },
+    "ESM2_LR": {
+      "expected_runs": 5,
+      "completed_runs": 5,
+      "status": "COMPLETE"
+    },
+    "ToxIBTL": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "CAPTP": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "ATSE": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "ToxiPep": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "Residue_GIN": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "ToxGIN": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "PeptiTox": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "GVP_PLM": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    },
+    "EGNN_PLM": {
+      "expected_runs": 15,
+      "completed_runs": 15,
+      "status": "COMPLETE"
+    }
+  },
+  "nan_inf_count": 0,
+  "best_pth_exists": true,
+  "best_pth_sha256": "c8995ced5ecc3e66d928b0505beb33aca0e9fb6cbff3f8a6807eba547f620b10",
+  "server_3slot_hydrated": true,
+  "server_3d_esm_hydrated": true,
+  "hemolysis32_hydrated": true,
+  "tables_generated": [
+    "results/tables/table1_main_baselines_sota.csv",
+    "results/tables/table2_ablations_summary.csv",
+    "results/tables/table3_paired_significance.csv",
+    "results/tables/table4_hemolysis32_summary.csv",
+    "results/tables/table5_cysteine_e4_stratification.csv",
+    "results/tables/table6_mechanistic_e1_e3.csv",
+    "results/tables/table_all_runs_detailed.csv"
+  ],
+  "timestamp": "2026-12-04T19:05:58+08:00"
+}

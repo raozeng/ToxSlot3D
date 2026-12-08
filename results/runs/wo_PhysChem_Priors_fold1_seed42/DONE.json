@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "wo_PhysChem_Priors_fold1_seed42",
+  "model_id": "wo_PhysChem_Priors",
+  "is_neural": true,
+  "fold": 1,
+  "seed": 42,
+  "debiased_loss_gamma": 0.35,
+  "debiased_stratum_weights": {
+    "gamma": 0.35,
+    "mean_raw_weight": 1.0514804801035762,
+    "p_train_cys0": 0.11697247706422019,
+    "p_train_cys1": 0.21910112359550563,
+    "p_train_cys2p": 0.7714083510261854,
+    "w_pos_cys0": 1.9295697361322188,
+    "w_neg_cys0": 0.9510400039965505,
+    "w_pos_cys1": 1.483820452167278,
+    "w_neg_cys1": 0.9510400039965505,
+    "w_pos_cys2p": 0.9510400039965505,
+    "w_neg_cys2p": 0.9510400039965505
+  },
+  "best_val_loss": 0.21357726504340252,
+  "val_MCC": 0.8282757667005255,
+  "outer_test_full_MCC": 0.8604830271108819,
+  "outer_test_sensitivity_MCC": 0.8589449268267099,
+  "checkpoint_relpath": "checkpoints/best_wo_PhysChem_Priors_fold1_seed42.pth",
+  "checkpoint_sha256": "5d660386f68595ea0aa784bb80619d524ff5d44d959161f6d00a486622116998",
+  "val_predictions_sha256": "1f938a4d9860bd33c36406bedb289c5cc05ad2c257c9947760c77a21e3927677",
+  "outer_test_predictions_sha256": "8a4e1c0eea6434863ba8d4a22d781fa06233d0a6927879eabdbe8dcf02bd0dc6",
+  "hemolysis32_predictions_sha256": "68282284015546eaa8f3908d4b9b6946aac3fa65a11b88b81bf36f2b13e23e30",
+  "timestamp": "2026-12-03T15:54:36+08:00"
+}

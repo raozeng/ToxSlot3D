@@ -1,0 +1,7 @@
+# Offline GPU Server Runtime Requirements — PeptiPhys3D Unified 20-Model Suite
+# Zero runtime dependency on dgl, biopandas, pandas, rdkit, or transformers:
+# all 1D/2D RDKit & FEGS features are pre-staged locally in data/processed/*.npz & *.pt.
+torch>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0

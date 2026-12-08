@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "mode": "full",
+  "device": "cuda:0",
+  "total_tasks": 270,
+  "completed_count": 270,
+  "resumed_skipped_count": 80,
+  "best_pth_exists": true,
+  "elapsed_seconds": 21565.51,
+  "updated_at": "2026-12-04T19:04:19+08:00"
+}

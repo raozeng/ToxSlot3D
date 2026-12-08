@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "components": 3138,
+  "maximum_group_size": 30,
+  "maximum_group_fraction": 0.007763975155279503,
+  "singletons": 2781,
+  "mixed_label_components": 0,
+  "all_unique_pairs": 7463316,
+  "edges_at_threshold": 1046,
+  "distance_reference_checks": 300,
+  "grouping_seconds": 0.8958497000858188,
+  "algorithm": {
+    "similarity": "1 - unit_cost_Levenshtein(s,t) / max(len(s),len(t))",
+    "threshold": 0.8,
+    "exact_edge_predicate": "5 * edit_distance <= max_length",
+    "grouping": "undirected connected components, all sequence pairs",
+    "outer_folds": 5,
+    "outer_seed": 42,
+    "inner_folds": 5,
+    "inner_seed_base": 142,
+    "inner_validation_choice": "first deterministic StratifiedGroupKFold holdout within outer development partition",
+    "minimum_per_class_per_role": 20,
+    "maximum_component_fraction": 0.2
+  },
+  "leakage": [
+    {
+      "outer_fold": 1,
+      "roles": "train vs val",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 1,
+      "roles": "train vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7959183673469388,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 1,
+      "roles": "val vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 2,
+      "roles": "train vs val",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 2,
+      "roles": "train vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 2,
+      "roles": "val vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7948717948717949,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 3,
+      "roles": "train vs val",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7948717948717949,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 3,
+      "roles": "train vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 3,
+      "roles": "val vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7959183673469388,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 4,
+      "roles": "train vs val",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 4,
+      "roles": "train vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 4,
+      "roles": "val vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7906976744186046,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 5,
+      "roles": "train vs val",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 5,
+      "roles": "train vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    },
+    {
+      "outer_fold": 5,
+      "roles": "val vs test",
+      "shared_groups": 0,
+      "pairs_ge_0_8": 0,
+      "max_similarity": 0.7954545454545454,
+      "exact_duplicates": 0
+    }
+  ],
+  "exact_sequence_duplicates": 0,
+  "outer_test_once_per_entity": true,
+  "validity": "all roles in all folds have >=20 examples of each numeric label; group disjoint",
+  "all_pairs_distance_matrix_sha256": "45a040a63be02a62d9d977d1e0544c4207b978d5f0d354389a755d30fa10030b"
+}

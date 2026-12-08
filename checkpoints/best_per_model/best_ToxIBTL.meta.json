@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "ToxIBTL",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 43,
+  "best_val_loss": 0.2444546942801155,
+  "source_checkpoint": "checkpoints/best_ToxIBTL_fold2_seed43.pth",
+  "sha256": "67b1c4b906d2c9773284f1a9a329ce020ea55e75242878ee8151af1c218321dd",
+  "updated_at": "2026-12-04T16:15:45+08:00"
+}

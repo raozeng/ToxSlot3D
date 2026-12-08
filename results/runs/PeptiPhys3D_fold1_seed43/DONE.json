@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "PeptiPhys3D_fold1_seed43",
+  "model_id": "PeptiPhys3D",
+  "is_neural": true,
+  "fold": 1,
+  "seed": 43,
+  "debiased_loss_gamma": 0.35,
+  "debiased_stratum_weights": {
+    "gamma": 0.35,
+    "mean_raw_weight": 1.0514804801035762,
+    "p_train_cys0": 0.11697247706422019,
+    "p_train_cys1": 0.21910112359550563,
+    "p_train_cys2p": 0.7714083510261854,
+    "w_pos_cys0": 1.9295697361322188,
+    "w_neg_cys0": 0.9510400039965505,
+    "w_pos_cys1": 1.483820452167278,
+    "w_neg_cys1": 0.9510400039965505,
+    "w_pos_cys2p": 0.9510400039965505,
+    "w_neg_cys2p": 0.9510400039965505
+  },
+  "best_val_loss": 0.19848955363309384,
+  "val_MCC": 0.8441558441558441,
+  "outer_test_full_MCC": 0.8781520284319214,
+  "outer_test_sensitivity_MCC": 0.8759972561073748,
+  "checkpoint_relpath": "checkpoints/best_PeptiPhys3D_fold1_seed43.pth",
+  "checkpoint_sha256": "551b45d5463b297dad62e919db816077ac368e7755a0a7660314f7ad69008a64",
+  "val_predictions_sha256": "07c01019fc49780d1a8c707a4a2a0d4508c8ee45b2499a4a810d990c1ca6bbc7",
+  "outer_test_predictions_sha256": "08ca1f5867f8f95b86dcca940f3941b3a3771584942577a6f2375bdae8217f8d",
+  "hemolysis32_predictions_sha256": "971e360cafb34e0b5564f49014b98d74cea80ce0e6d303c77ca47459388b5688",
+  "timestamp": "2026-12-03T12:24:06+08:00"
+}

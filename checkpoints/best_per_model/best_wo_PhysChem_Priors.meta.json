@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_PhysChem_Priors",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 43,
+  "best_val_loss": 0.17388638801231895,
+  "source_checkpoint": "checkpoints/best_wo_PhysChem_Priors_fold2_seed43.pth",
+  "sha256": "2183b65bd791171dfe8d3326daeea5080425267af52e25bcb07a47cca1bba313",
+  "updated_at": "2026-12-03T16:12:59+08:00"
+}

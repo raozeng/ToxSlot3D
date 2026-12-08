@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "ATSE",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 43,
+  "best_val_loss": 0.2738471004605833,
+  "source_checkpoint": "checkpoints/best_ATSE_fold2_seed43.pth",
+  "sha256": "7a3ac6e54f254cc0dae738a559fb536f07d6dc9aa3e8ce17489b984033fc9368",
+  "updated_at": "2026-12-04T16:57:10+08:00"
+}

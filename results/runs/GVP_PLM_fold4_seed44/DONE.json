@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "GVP_PLM_fold4_seed44",
+  "model_id": "GVP_PLM",
+  "is_neural": true,
+  "fold": 4,
+  "seed": 44,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.21560952907919084,
+  "val_MCC": 0.8476531717062269,
+  "outer_test_full_MCC": 0.8268343200031152,
+  "outer_test_sensitivity_MCC": 0.8268343200031152,
+  "checkpoint_relpath": "checkpoints/best_GVP_PLM_fold4_seed44.pth",
+  "checkpoint_sha256": "53f261f8a0fd7cd7ea5cbb594820363acb0964f8f8548bb08eeaf4d537fb786f",
+  "val_predictions_sha256": "0c8a6b0f66e3042d54289e921382b2fef30eebc427b7e99d5fa9088ff537c663",
+  "outer_test_predictions_sha256": "8e6437ee1c041d64e5de3c16e5d5aaff292fe9bbc1c073a5828adbb5d70798b9",
+  "hemolysis32_predictions_sha256": "1fadf1188895b99f3a7e262b85d2e6f9354b4849ce2dc37a88de8f794bbd938d",
+  "timestamp": "2026-12-04T18:43:37+08:00"
+}

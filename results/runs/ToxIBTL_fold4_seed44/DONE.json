@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "exp_id": "ToxIBTL_fold4_seed44",
+  "model_id": "ToxIBTL",
+  "is_neural": true,
+  "fold": 4,
+  "seed": 44,
+  "debiased_loss_gamma": 0.0,
+  "debiased_stratum_weights": null,
+  "best_val_loss": 0.25409012300575473,
+  "val_MCC": 0.8252438766507939,
+  "outer_test_full_MCC": 0.7987541917531452,
+  "outer_test_sensitivity_MCC": 0.7987541917531452,
+  "checkpoint_relpath": "checkpoints/best_ToxIBTL_fold4_seed44.pth",
+  "checkpoint_sha256": "378a7446162ede8ae553c419baf71b80f26229c68ba1a00fc2187acb4f212225",
+  "val_predictions_sha256": "287a7a8eb0058dec5fdfcafa440a3a914ede702086fcd442f5c32e40974f3949",
+  "outer_test_predictions_sha256": "035962cd900d0bcf5efe711b631d3eb14fb810b510ee4953bfb34bebe01acb40",
+  "hemolysis32_predictions_sha256": "58d7dda04b097a20d5b694c88c6d76c3b2b4fcc0ce18e55e119b552cdae8cfd6",
+  "timestamp": "2026-12-04T16:27:59+08:00"
+}

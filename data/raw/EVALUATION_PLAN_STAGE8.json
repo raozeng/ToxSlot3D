@@ -1,0 +1,178 @@
+{
+  "scope": "development-cohort grouped outer evaluation; NOT independent external validation",
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "target_runs": 75,
+  "primary_comparisons": [
+    "C-B",
+    "D-E",
+    "D-A"
+  ],
+  "secondary_comparisons": [
+    "C-A",
+    "E-A"
+  ],
+  "threshold": 0.5,
+  "batch_size": 2,
+  "dtype": "float32",
+  "checkpoint_selection": "existing validation-BCE checkpoint, unchanged",
+  "full_n": 3850,
+  "sensitivity_n": 3774,
+  "fold_counts": {
+    "1": {
+      "full_n": 771,
+      "full_positive": 386,
+      "sensitivity_n": 695,
+      "sensitivity_positive": 363,
+      "excluded_groups": 32,
+      "excluded_n": 76
+    },
+    "2": {
+      "full_n": 769,
+      "full_positive": 383,
+      "sensitivity_n": 769,
+      "sensitivity_positive": 383,
+      "excluded_groups": 0,
+      "excluded_n": 0
+    },
+    "3": {
+      "full_n": 767,
+      "full_positive": 384,
+      "sensitivity_n": 767,
+      "sensitivity_positive": 384,
+      "excluded_groups": 0,
+      "excluded_n": 0
+    },
+    "4": {
+      "full_n": 771,
+      "full_positive": 386,
+      "sensitivity_n": 771,
+      "sensitivity_positive": 386,
+      "excluded_groups": 0,
+      "excluded_n": 0
+    },
+    "5": {
+      "full_n": 772,
+      "full_positive": 386,
+      "sensitivity_n": 772,
+      "sensitivity_positive": 386,
+      "excluded_groups": 0,
+      "excluded_n": 0
+    }
+  },
+  "pilot_test_ids": [
+    "PEPTITOX_01736938d9533f3d11268bf3e6c41fb7653db1058a83bc6411f10c7ae17c5adc",
+    "PEPTITOX_08c49b7e415a1a47aa169ccc5bfc03ab642d7ce0874f02511665f9cfcfe0dd55",
+    "PEPTITOX_0e33dc8356f32882b72d07401fea1809974e833d9724de604c72d691cfd38972",
+    "PEPTITOX_32f004d0d6bd727aa2f12a02b97082c089d7520db31a27c6480793676f024598",
+    "PEPTITOX_3d905410c5d8c4e706e94b4f1f115b4785994318b474004e174d241406e0d666",
+    "PEPTITOX_4475876a650e4cec9ece7d6157162eb899f6346d1b40c116d46579df536282b7",
+    "PEPTITOX_50557e985c1729623cbd990c1eb44e0cc2b045d3b8b345ef6130661b0e2c92ba",
+    "PEPTITOX_630d7b0b4fea4334111649411bd69c294db95decdca00ce8f5ed306280ffb4b2",
+    "PEPTITOX_65c3ee9462285e4bbde8ae6e4e2be91ee19b7d2839280dede8937296cad2b76a",
+    "PEPTITOX_71f68386219f39cae9ab5390709d1af57ad0d0509ec0239110c4697dd3cabb32",
+    "PEPTITOX_768ca651faa4abe5a384b2fe73e79a0d8aeda11e3df965233e2486ce76e87f47",
+    "PEPTITOX_7e8330f9f86141ef8ce5cdcae352835544014d2fd317bc9da0d86a9980818704",
+    "PEPTITOX_853c534b88911742538ff8370b85044c6afc359a6aad05a5173179acd4a8823f",
+    "PEPTITOX_8743beae05d7018b571ff4c8210d05c667bf2e92f07987b6c4fa31993e676654",
+    "PEPTITOX_8ad3fdc57d5a0cbe5fe6983c13492ec1e46fdf8c36d1b4c25a84b9d6824065d1",
+    "PEPTITOX_8fe96e0d48a4c3362224aecb3bf28d88c46782a7792b8224f3661ea60762988f",
+    "PEPTITOX_9a82cb2900a3bc8ec947074839233d539f354dfdcc123101449126ae061d6208",
+    "PEPTITOX_a207583d3fce2a43dcde109f47f2146e60a610977b342c9e0c60c967d661aa21",
+    "PEPTITOX_a3edaf93f1b9888f0bce5e1a457354869698e9ea90bb2ee2ad5df9e80401ade4",
+    "PEPTITOX_acebaf6b1032e7618fd12fcb91edc3091d529b09f2412535c9b4426530077110",
+    "PEPTITOX_b1fe9d18483983175b3dcd5b5c37068ed5f7589df89f68ee61bd482c5e88c684",
+    "PEPTITOX_b2db72894df95dc99cbf6ce2988f97eca66d7607dca82288f8ca591441ff7a08",
+    "PEPTITOX_cc2693cb6dcd2cbb73fb491677d742dd886ae3a7dd6d1854306479addf475a25",
+    "PEPTITOX_cd63b15cc67b49dcd07fcc0298ae72605ed0c299f2ce1417f8c6e3b0d4c8b1bb",
+    "PEPTITOX_cd9e13c993c2ca71775aaab273aa25d9f7084d3ef8b572f0983223f573b4e2e0",
+    "PEPTITOX_d7ccf99ced779bd8081966668d20daba314f3ef5a5589933fa32c41681a41ca0",
+    "PEPTITOX_def2dfbe93bd85a40d7594beac29fd176dc26f75a57e5fe350a731ed46b9e6f4",
+    "PEPTITOX_e973648d9e8c6ebd45b0a658382997837dc73f46e68d2e95c1d2e81bdb6184f9",
+    "PEPTITOX_f12365b17d94278169b514e26ef0fca0f27baa0c38a70a93c010a4ed08040cbe",
+    "PEPTITOX_f16a34c14a7d263a3055f83817c39536d15555bb6bed06005e96f8d08cfffced",
+    "PEPTITOX_f656e0b17641f200e38c6ea329ca5ba0a2b805e72fd2aa56a9b6f003c85846ce",
+    "PEPTITOX_fbdd0b461d23b6281d3c0cd0dabfc3c0953ddb73bf082752839bf856a6d17767"
+  ],
+  "pilot_exposed_groups": [
+    "CC_04a5e3cf19f1f39f5cd27f97b901cc6bdbb938dab8443c68960cc81b0d374cb5",
+    "CC_050cffdf946936e673bd775d317fdda63183e092de5190b352a60d49f52b603e",
+    "CC_0af96209de386c3c4f010e789668df0f50585bc159525eb9d30cf0b26a5a7d87",
+    "CC_0c0cf33876d25c5dbb7ad796ca64de24ddd758fa823c39f886cfadd67591f168",
+    "CC_0fb18195186dc32ece2e09bec6fdf91ba17433cb36656145a5bd7ce749c0be8a",
+    "CC_175c6b3fb542b903a3371202ecc049a88cc2384729e8f6cddadcdf9a4178cc7d",
+    "CC_1a0cdb25d978cb2a76b42985e73513d72fee260a09059d1ccb11ae74f0b46d14",
+    "CC_1b8cad84bb2c6e0f8f419fe292c2fb89bb202012e96e05c3a550f6d25283171e",
+    "CC_256c04c3be954e6d994e87cc6a2d07bee73db46617f2d5a94d87d7ad59ef9e4f",
+    "CC_2750338f6de4e46ea24e574bcc3d81f3a88334c7213bb45f2b07e6ebf6f0c531",
+    "CC_299916fe611e009a8b85667cc45e735df81fc85a2bad04cb84e2eda355fbe49e",
+    "CC_37bfadcf1d7ff7a1c83db0bfeb5042d216aca00b1d7f0ca99ee40485bef6dd6a",
+    "CC_3af0279d9f0d04a251cb8eb5552e4997173426182d280b039d39331fecdb182c",
+    "CC_3d7ffd6d141881975ba965a9213d5df75c844359cc089cac4d81fe68832fa0d3",
+    "CC_42c09bea354977ecdd9741ca7801302478200a384fcf1312812ec549f12fdad3",
+    "CC_4ff8224835ce1515f9faeb176f35e7c2af1213080da79fa4bf092c721c0178a1",
+    "CC_50234dd785c297d70ecb027aefe630e0c7acaebf586f8a525eae88d93bdb1998",
+    "CC_5cec0a16e868d4e1c4fb11c77057ed59d202dc66a30312ed1311b6a4e5635cf7",
+    "CC_6a15338a6fb0e7517c59c7cfec4e009455772be922270c6187a1d3694d5e9256",
+    "CC_71d23ed8cd4b3c766a3cfa1da15efcf8fd0e1a799d3e0a689b8a3da33472b769",
+    "CC_7c0dc881ee05559de4483a6d8bd9a0f4408db54f7c806da13908950a3d6485a9",
+    "CC_7fd8397d5bc46c145eee505a2e39dc31b0649a785bc33251b996cbcacb2e92ba",
+    "CC_97c0cd497dd45264287f15f7e531619644db3bfc11fc28bf3192babb34a92325",
+    "CC_bfdeccc6aaf18574004924a386b4a07c68487456b3318ad80a11148b9acca1d0",
+    "CC_ce41ca54d1ecb0ad6fe43dde7a535ff4da72ff7bc435e16497f537b45df342f0",
+    "CC_de7a5ba47a525c92094671e26b23cd3ed71e1422c660dbe1d3fb30748c11fb95",
+    "CC_e0fc473a45874babd6afcd25ee9f57e99f7fb3b6f419107e4c8cbee8d8d43991",
+    "CC_e1693d70eb2066028c4dc0e0e0d74f36b2581242a2636acca41609e074f14587",
+    "CC_e5a6a3d480c49d0062cc830b35b9ba15d1b09873c8510245d9f1264677aa396c",
+    "CC_e615c33d10273399b3db7db14cdcfa5e003228a64038f77239e21bb19298f138",
+    "CC_f90d6a8a7d3bed847fe89ab43b0a449daf71d21ad041a5616fbcb58c13d7e4f5",
+    "CC_fe46939d25302030436dc3707a8ca350040d623c2788f78b3e5247c1bfe10942"
+  ],
+  "sensitivity_rule": "exclude ALL current-cohort members of the 32 original Stage3 Pilot-test groups; score mask only",
+  "inference": "each checkpoint predicts its own outer-test once; sensitivity reuses predictions",
+  "input_sha256": {
+    "manifest": "2f9db1e9551d027dfd26314a4576e19bcc61c8b6646a1838e3c5794dd45e9699",
+    "split": "927ef09bca7b8487b285453553b1b6fb736ae29fad3d43a4d519206761be36f0",
+    "pilot_192": "62e7e5e8e1a89493176ccc88d1dd13bf409c9844a10a5720966507306b253b9d",
+    "stage7_results": "e3ae9ab0c7c882e94cb810fada362050bce18bfc353dd3fdfb578c246aaf687c"
+  },
+  "source_sha256": {
+    "cv_common.py": "1459d924f1b92d46af0a23021f2dcf2b83de06e261e447f3c204a9ed98a27f90",
+    "resource_guard.py": "9456d9154ee2a2cb075cc6140b6ecc37ad0234b268ca5eaed3481a4871b449d5",
+    "variant_factory.py": "6b77ccbb1fc86ebc192c6bb1625dc2fc4385e8c0d779f44875050d0ea40bc4ba",
+    "source/dataset.py": "3ac7c9cc2c4a672f107cbbaa964c506f90fce4861e0ab3998070288eb8123e6f",
+    "source/pilot_models.py": "eff47bd37c9dd92b0997ad58f3ea01a080793cf8fa21a8c6bd2daea6121c56ac",
+    "source/train_eval_peptiphys3d.py": "3363d51ea5e488ae307814463da23e00780832aff6d1982e22ed8c5651a448e4",
+    "source/train.py": "c924be485c0deccb6b000d40d3d10720b23830bee47b64bab52730132426a7fb",
+    "source/model_peptiphys3d.py": "075e2ff3ea06b59ce0cbae067ebd3d4f4cb1cb17859be43df5e18649cc502e9c",
+    "source/extract_pharmacophore_features.py": "53532a232719308501c55b5060e7282f7c1833f5e23f9b656984eef6e5e54241",
+    "source/io_contract.py": "aceecbdf4049fc5ac8a4a71930e1b92ab2086b4c2429f6ef68b319248be0e95e"
+  },
+  "stage4_protocol_sha256": "d397676824a910b1e6f56b2ece4fd08eebea689b08483a2c966b03feca4061a4",
+  "evaluator_sha256": "3930eb76b0308259c612a59203f2545c40f5bef6d23b277d9ab4e536c84a3063",
+  "summarizer_sha256": "08beb3ec69d2387609e874d4549d04d33e5055b1e89daf2a0a4aaf596058c965",
+  "statistical_policy": "fold-first paired seed means; no iid-15 significance tests",
+  "limits": {
+    "output_bytes": 268435456,
+    "evaluation_seconds": 7200,
+    "host_reserve_bytes": 17179869184
+  },
+  "created": "2026-11-05T22:25:51+08:00"
+}

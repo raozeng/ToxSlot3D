@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "model_id": "wo_SubResidue_Slots",
+  "is_neural": true,
+  "fold": 2,
+  "seed": 43,
+  "best_val_loss": 0.17184926874393444,
+  "source_checkpoint": "checkpoints/best_wo_SubResidue_Slots_fold2_seed43.pth",
+  "sha256": "39d760aa0f727c4e488473c31189e3d8022642e88237089bc0d676a7f5654150",
+  "updated_at": "2026-12-03T14:41:14+08:00"
+}
